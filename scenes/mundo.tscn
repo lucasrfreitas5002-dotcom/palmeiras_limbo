@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/mapa.gd" id="1_mapa"]
+[ext_resource type="Script" path="res://scripts/jogador.gd" id="2_jogador"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jogador"]
+radius = 8.0
+
+[node name="Mundo" type="Node2D"]
+y_sort_enabled = true
+
+[node name="Mapa" type="Node2D" parent="."]
+script = ExtResource("1_mapa")
+
+[node name="Jogador" type="CharacterBody2D" parent="."]
+y_sort_enabled = true
+position = Vector2(1280, 960)
+script = ExtResource("2_jogador")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Jogador"]
+position = Vector2(0, -6)
+shape = SubResource("CircleShape2D_jogador")
+
+[node name="Camera2D" type="Camera2D" parent="Jogador"]
+zoom = Vector2(1.2, 1.2)
+limit_left = 0
+limit_top = 0
+limit_right = 2560
+limit_bottom = 1920
+editor_draw_limits = true
