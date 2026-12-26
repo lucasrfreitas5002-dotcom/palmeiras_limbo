@@ -6,8 +6,9 @@
 <img src="https://img.shields.io/badge/status-em%20constru%C3%A7%C3%A3o-orange" alt="Em construção">
 </p>
 
-RPG 2D visto de cima, feito por dois amigos, de brincadeira: **Lucas (Alemão)** e **Nicolas (Nikito)**.
-A ideia é criar, testar e se divertir.
+RPG 2D visto de cima,
+: ** (Alemão)** e **(Nikito)**.
+A ideia é criar, testar.
 
 ![Vila inicial](docs/img/mapa.png)
 
