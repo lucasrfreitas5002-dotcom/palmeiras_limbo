@@ -1,36 +1,30 @@
 # Coroas Partidas Online
 
-RPG online 2D, visto de cima (3/4), de fantasia medieval: reis, magia e guerra entre casas.
-Jogo original: não copiar nomes, mapas, sprites, músicas ou personagens de outros jogos, livros ou séries.
+RPG 2D visto de cima (3/4), projeto de brincadeira de dois amigos: Lucas (Alemão) e Nicolas (Nikito).
 
 ## Pilha
-- Godot 4.8 (versão Standard), GDScript com tipos
-- Renderizador Compatibility
-- Alvo inicial: computador (Linux), com interface pensada para celular depois
+- Godot 4.8 (Standard), GDScript com tipos, renderizador Compatibility
+- Alvo inicial: computador (Linux)
 
-## História
-O último rei morreu sem herdeiro e a Coroa de Vidro se quebrou em quatro pedaços.
-Casas: Varren (gelo), Solmar (maré), Cindral (fogo), Ervadal (raízes).
-O jogador é um plebeu que jura lealdade a uma casa.
+## Liberdade criativa
+- Os dois têm liberdade total para criar e mudar o projeto.
+- Ainda NÃO existe história oficial. Cada um cria a sua parte; não precisa combinar.
+  O que estiver em docs/CONTEXTO.md sobre reis, casas e coroa é só rascunho de ideias.
+- Jogo original: não copiar código, arte, mapas, nomes, músicas ou personagens de outras obras.
 
-## Estrutura de pastas
-- scenes/  cenas (.tscn)
-- scripts/ código (.gd)
-- assets/  sprites, sons, fontes (anotar origem e licença em assets/CREDITOS.md)
+## Regra do diário (obrigatória)
+- Antes de dar qualquer tarefa por encerrada, adicionar uma entrada no TOPO de docs/DIARIO.md,
+  no modelo que está lá: data, quem, o que fez, arquivos, como testar e pendências.
+- Se não souber quem está trabalhando (Lucas ou Nicolas), perguntar.
+- Nunca apagar entradas antigas.
+- Lembrar o usuário de fazer commit e push.
 
 ## Regras de trabalho
 - Responder em português.
-- Uma tarefa pequena por vez. Explicar o plano e esperar confirmação antes de editar.
-- Comunicação entre nós por sinais; evitar caminhos fixos entre cenas.
-- Na rede, o servidor decide posição, dano e inventário.
-- Ao terminar, dizer como testar no editor.
+- Ler README.md e docs/DIARIO.md antes de começar.
+- Uma tarefa por vez. Mostrar o plano e esperar o OK antes de editar.
 - Não adicionar plugins ou dependências sem perguntar.
+- Ao terminar, dizer como testar.
 
-## Ordem de construção
-1. Preparar  2. Andar  3. Espada  4. Rede  5. Primeira vila  6. Arena  7. Teste com amigos
-
-Bloco atual: 2 (Andar).
-
-## Continuidade
-- Leia docs/CONTEXTO.md antes de começar e TAREFA.md para saber o que fazer agora.
-- Ao terminar um bloco testado, atualize a seção "Estado atual" do docs/CONTEXTO.md.
+## Pastas
+scenes/ cenas, scripts/ código, assets/ imagens e sons (créditos em assets/CREDITOS.md), docs/ diário e contexto
